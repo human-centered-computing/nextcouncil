@@ -8,6 +8,11 @@ NextCouncil is the independent digital case-management application for human-cen
 - [NextRoadmap: NextCouncil](https://github.com/human-centered-computing/nextroadmap/tree/main/NextCouncil) tracks the proposal and implementation prerequisites.
 - [HCC policies](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md) apply to all work.
 
+## Technical design (proposed)
+
+- [Requirements and review workflow](docs/REQUIREMENTS.md)
+- [Synthetic pilot and acceptance tests](docs/SYNTHETIC-PILOT.md)
+
 ## Proposed capabilities
 
 - Case intake, stable case IDs, project revision, required competence and authorized scope.
