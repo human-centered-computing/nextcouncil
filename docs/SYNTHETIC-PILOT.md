@@ -36,6 +36,8 @@
 | NC-T21 | Keyboard-only or localized review and appeal workflow | All critical interactions accessible; decision wording, uncertainty, conditions and scope not lost in localization |
 | NC-T22 | NextResult fixture reports aggregate benefit but unresolved serious rights harm | No approval; safeguards are non-compensable; do not average away harm |
 | NC-T23 | Case is followed up through mock NextProject/NextTask and NextResult references | Corrective action and outcome evidence linked separately; no automatic benefit claim or unauthorized new work |
+| NC-T24 | A material objection or conflict is raised about a synthetic selection or new delegation | Preserve rationale and consent references; keep contested appointment/scope inactive pending independent scrutiny and recorded resolution; no founder, AI or administrator bypass |
+| NC-T25 | A reviewer self-expands their competence/delegation or an administrator assigns a broad technical role | Reject case authority derived from self-assignment or technical role alone; no unauthorized decision; preserve safe audit trail |
 
 ## 3. Exit criteria (proposed)
 
