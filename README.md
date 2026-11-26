@@ -1,2 +1,28 @@
-# nextcouncil
-Human-centered governance case management: independent review, evidence references, reasoned human decisions, appeals, and audit trails.
+# NextCouncil
+
+**Status:** Founding software workspace — documentation only. No running application, active Council, appointments, case decisions, or release gate.
+
+NextCouncil is the independent digital case-management application for human-centered governance and review in the Human-Centered Computing (HCC) ecosystem. Its purpose is to support efficient, accountable, evidence-based decisions by qualified independent humans without imposing a presidency, fixed Council size, quorum or collective vote for ordinary cases.
+
+- [Human-Centered Review Council (HCRC)](https://github.com/human-centered-computing/human-centered-review-council) defines the institutional rules and human authority. It is not the software.
+- [NextRoadmap: NextCouncil](https://github.com/human-centered-computing/nextroadmap/tree/main/NextCouncil) tracks the proposal and implementation prerequisites.
+- [HCC policies](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md) apply to all work.
+
+## Proposed capabilities
+
+- Case intake, stable case IDs, project revision, required competence and authorized scope.
+- A member and delegation register that references approved human appointments, acceptance, qualifications and conflicts. Identity or access alone does not create decision authority.
+- Independent, asynchronous individual reviews; evidence references, human-benefit findings, reasoned decisions, conditions, corrective actions and follow-up.
+- Mandatory additional independent scrutiny for serious risks, material disputes or missing expertise; conflicted or out-of-scope reviewers cannot approve.
+- Independent appeals by a qualified non-conflicted reviewer who did not participate in the original decision. Defer if none is available.
+- Versioned audit trail, correction and protected publication; confidentiality, least privilege and accessible multilingual interfaces.
+
+## Governance boundary
+
+The HCC founder selects members exclusively from existing HCC members under the Council's approved rules. Selection authority does not authorize intervention in a case or create a presidency. Each qualified, delegated, independent member may decide an ordinary case within scope. A project owner may provide evidence but cannot independently approve their own work. AI may assist with verified analysis and translation; it has no membership or approval authority. The software must fail closed if evidence, authority, independence or safeguards are insufficient.
+
+NextCouncil does not perform outcome measurement (NextResult), independent evidence verification (NextAudit), project delivery (NextDeveloper), source management (NextCode), corrective task execution (NextProject/NextTask), or general voting (NextVote). It integrates with them through established provider-neutral contracts, and may use NextID/NextRole for access controls, NextStorage for protected evidence and NextLog for traceability. These are design intentions, not implemented integrations.
+
+## Development and release
+
+The initial private repository is for requirements and design. Implement and test a synthetic low-risk pilot only after separate human authorization and governance readiness. Do not collect real case data, grant production capabilities, or enable binding release gates until the Council and controls are formally approved. Keep project-specific code, tests and releases here; planning belongs in NextRoadmap. English is canonical; localization should be designed in. Organization software is intended to follow the HCC AGPL-3.0 default; an explicit license and artifact-specific exceptions must be verified before publication.
