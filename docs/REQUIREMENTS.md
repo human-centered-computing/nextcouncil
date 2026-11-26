@@ -16,7 +16,7 @@ NextCouncil coordinates independent human reviews of exact HCC project revisions
 | Administrative steward | Route cases, manage sanitized records and authorized access requests | No supervisory case authority or approval by virtue of administration |
 | AI/workload | Produce clearly attributed evidence assistance, translation or analysis within permissions | No council membership, human credential, signature, approval, vote, authority grant or autonomous release |
 
-No fixed membership count, chair, mandatory meeting or quorum. Ordinary review may be decided by one eligible human. Identity, system role, HCC membership and actual Council appointment/delegation are distinct records.
+No fixed membership count, chair, mandatory meeting or quorum. Ordinary review may be decided by one eligible human. Identity, system role, HCC membership and actual Council appointment/delegation are distinct records. Only existing HCC members may be selected by the founder. Selection requires documented eligibility, competence, consent, independence, conflicts and rationale; selection and scope records are independently reviewable. Material conflicts or objections must receive independent scrutiny; a contested appointment or delegation change remains inactive until resolved. No software or AI ranking may determine member selection, and no reviewer may expand their own authority. An administrator or organization owner cannot gain case authority by assigning a technical role.
 
 ## 2. Proposed user journeys and views
 
@@ -33,7 +33,7 @@ Stable opaque identifiers must not embed private names, contact data or provider
 
 | Record | Required logical fields |
 | --- | --- |
-| MemberDelegation | member_id, verified linked human principal, confirmed HCC membership reference, approved appointment and consent reference, competence domains, delegated decision types and limits, effective/revocation status, conflict disclosures, approving governance reference |
+| MemberDelegation | member_id, verified linked human principal, confirmed HCC membership reference, approved appointment and consent reference, competence domains, delegated decision types and limits, effective/expiry/revocation and contested status, conflict disclosures, selection rationale reference, independent scrutiny/resolution reference when required, approving governance reference |
 | ReviewCase | case_id, source project and exact immutable revision, authorized requester, scope, affected groups, requested decision, risk flags, governance policy revision, evidence references, state and version |
 | EvidenceReference | evidence_id, source/provenance, artifact/revision integrity reference, verification status and independent audit reference, permitted access, classification, retention reference; no raw sensitive evidence in Git |
 | ReviewRecord | reviewer, membership/delegation snapshot, independence and scope checks, evidence/verifications, findings, uncertainty, harm/rights assessment, objections, rationale |
@@ -49,7 +49,7 @@ Case lifecycle: `submitted → eligibility_check → assigned → reviewing → 
 
 Allowed dispositions: **approved**, **conditional approval**, **correction required**, **deferred — insufficient evidence/authority**, **withhold recommendation or expressly delegated decision**. Conditional approval is not authorized release; all conditions and applicable gates remain independently verifiable. By default, decisions are advisory.
 
-An ordinary case claim and decision require human authentication, active appointment, effective relevant delegation, competence, absence of material conflict, authorized evidence access and recorded review. Your own project or contribution cannot be self-approved. Recheck authorization at write time; denial, revocation, expired delegation or missing evidence does not become approval.
+An ordinary case claim and decision require human authentication, active appointment, effective relevant delegation, competence, absence of material conflict, authorized evidence access and recorded review. Your own project or contribution cannot be self-approved. Recheck authorization at write time; denial, revocation, expired or contested delegation, pending unresolved selection conflict or missing evidence does not become approval. The state of a material appointment or mandate objection must be independently resolved before the corresponding authority is applied.
 
 For serious safety or rights risk, credible conflict, material dispute or missing competence, hold approval until independent specialist review and an approved escalation path resolve applicable concerns. The software must never let a single reviewer or founder override unresolved serious harm. Material conflicting judgments cannot be resolved by speed, rank or numerical vote. Preserve the dispute and route to an uninvolved qualified reviewer. If none is available, defer without automatic approval.
 
