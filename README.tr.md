@@ -1,0 +1,31 @@
+# NextCouncil
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
+**Durum:** Kuruluş aşamasındaki yazılım çalışma alanı; yalnız dokümantasyon. Çalışan uygulama, aktif kurul, atama, vaka kararı veya yayın kapısı yoktur.
+
+NextCouncil, HCC ekosisteminde insan merkezli yönetişim ve inceleme için bağımsız dijital vaka yönetimi uygulamasıdır. Olağan vakalarda başkan, sabit üye sayısı, toplantı yeter sayısı veya toplu oylama zorunluluğu olmadan yetkin bağımsız insanların verimli, hesap verebilir ve kanıta dayalı kararlarını destekler.
+
+- [Human-Centered Review Council](https://github.com/human-centered-computing/human-centered-review-council) kurumsal kuralları ve insan yetkisini belirler; yazılım değildir.
+- [NextRoadmap: NextCouncil](https://github.com/human-centered-computing/nextroadmap/tree/main/NextCouncil) öneriyi ve uygulama önkoşullarını izler.
+- [HCC politikaları](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md) geçerlidir.
+
+## Teknik tasarım (öneri)
+- [Gereksinimler ve inceleme iş akışı](docs/REQUIREMENTS.md)
+- [Sentetik pilot ve kabul testleri](docs/SYNTHETIC-PILOT.md)
+
+## Önerilen yetenekler
+- Vaka kabulü, kalıcı vaka kimliği, proje revizyonu, gerekli yetkinlik ve yetki kapsamı.
+- Onaylı insan atamalarını, kabulünü, niteliklerini ve çıkar çatışmalarını referans alan üye ve yetki kaydı. Kimlik veya erişim tek başına karar yetkisi vermez.
+- Bağımsız eşzamansız bireysel incelemeler, kanıt bağlantıları, insan faydası bulguları, gerekçeli kararlar, koşullar, düzeltmeler ve izleme.
+- Ciddi risk, önemli anlaşmazlık veya yetkinlik eksikliğinde ek bağımsız inceleme; çıkar çatışması olan veya yetki dışı kişiler onaylayamaz.
+- İlk karara katılmamış yetkin ve bağımsız kişiyle itiraz incelemesi; böyle biri yoksa erteleme.
+- Sürümlü denetim izi, düzeltme ve korumalı yayın; gizlilik, asgari yetki, erişilebilir çok dilli arayüzler.
+
+## Yönetişim sınırı
+HCC kurucusu üyeleri yalnız mevcut HCC üyelerinden, onaylı kurul kurallarına göre seçer. Seçim yetkisi vakaya müdahale veya başkanlık yetkisi vermez. Yetkin, yetkilendirilmiş, bağımsız üye kapsamındaki olağan vakaya karar verebilir. Proje sahibi kanıt sunabilir fakat kendi çalışmasını bağımsız onaylayamaz. Yapay zekâ doğrulanmış analiz ve çeviriye yardım edebilir; üye veya onay yetkisi yoktur. Kanıt, yetki, bağımsızlık veya koruma yetersizse sistem işlemi reddetmelidir.
+
+NextCouncil sonuç ölçümü (NextResult), bağımsız kanıt doğrulama (NextAudit), teslimat (NextDeveloper), kaynak yönetimi (NextCode), düzeltme görevleri (NextProject/NextTask) veya genel oylama (NextVote) yapmaz. Sağlayıcıdan bağımsız sözleşmelerle bütünleşmesi; NextID/NextRole, NextStorage ve NextLog kullanması planlanır, henüz uygulanmış değildir.
+
+## Geliştirme ve yayın
+Başlangıçta gizli depo gereksinim ve tasarım içindir. Ayrı insan yetkilendirmesi ve yönetişim hazırlığı sonrası düşük riskli sentetik pilot uygulanıp test edilir. Kurul ve kontroller resmen onaylanmadan gerçek vaka verisi toplanmaz, üretim yetkisi verilmez ve bağlayıcı yayın kapıları açılmaz. Kod, test ve yayın burada, planlama NextRoadmap'te tutulur. İngilizce kanoniktir; yerelleştirme tasarımda ele alınır. HCC varsayılan AGPL-3.0 lisansı hedeflenir; yayın öncesi açık lisans ve bileşen istisnaları doğrulanır.
