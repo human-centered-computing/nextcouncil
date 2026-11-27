@@ -1,5 +1,7 @@
 # NextCouncil
 
+> Çeviri durumu: Yapay zekâ destekli taslak; insan dil incelemesi bekliyor.
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Durum:** Kuruluş aşamasındaki yazılım çalışma alanı; yalnız dokümantasyon. Çalışan uygulama, aktif kurul, atama, vaka kararı veya yayın kapısı yoktur.

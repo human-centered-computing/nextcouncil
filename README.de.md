@@ -1,5 +1,7 @@
 # NextCouncil
 
+> Übersetzungsstatus: KI-unterstützter Entwurf, menschliche Sprachprüfung ausstehend.
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Status:** Arbeitsbereich im Aufbau – nur Dokumentation. Keine laufende Anwendung, kein aktiver Rat, keine Ernennungen, Fallentscheidungen oder Freigabesperren.
