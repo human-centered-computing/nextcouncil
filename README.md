@@ -1,5 +1,7 @@
 # NextCouncil
 
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 **Status:** Founding software workspace — documentation only. No running application, active Council, appointments, case decisions, or release gate.
 
 NextCouncil is the independent digital case-management application for human-centered governance and review in the Human-Centered Computing (HCC) ecosystem. Its purpose is to support efficient, accountable, evidence-based decisions by qualified independent humans without imposing a presidency, fixed Council size, quorum or collective vote for ordinary cases.

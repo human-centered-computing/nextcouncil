@@ -1,0 +1,33 @@
+# NextCouncil
+
+> Übersetzungsstatus: KI-unterstützter Entwurf, menschliche Sprachprüfung ausstehend.
+
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
+**Status:** Arbeitsbereich im Aufbau – nur Dokumentation. Keine laufende Anwendung, kein aktiver Rat, keine Ernennungen, Fallentscheidungen oder Freigabesperren.
+
+NextCouncil ist die eigenständige digitale Fallverwaltung für menschenzentrierte Governance und Prüfung im HCC-Ökosystem. Sie soll qualifizierte unabhängige Menschen bei effizienten, verantwortlichen und evidenzbasierten Entscheidungen unterstützen, ohne für gewöhnliche Fälle einen Vorsitz, feste Mitgliederzahl, Quorum oder kollektive Abstimmung vorzuschreiben.
+
+- Der [Human-Centered Review Council](https://github.com/human-centered-computing/human-centered-review-council) legt institutionelle Regeln und menschliche Entscheidungsbefugnisse fest; er ist nicht die Software.
+- [NextRoadmap: NextCouncil](https://github.com/human-centered-computing/nextroadmap/tree/main/NextCouncil) verfolgt Vorschlag und Umsetzungsvoraussetzungen.
+- Die [HCC-Richtlinien](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md) gelten für alle Arbeiten.
+
+## Technischer Entwurf (Vorschlag)
+- [Anforderungen und Prüfablauf](docs/REQUIREMENTS.md)
+- [Synthetischer Pilot und Abnahmetests](docs/SYNTHETIC-PILOT.md)
+
+## Vorgesehene Funktionen
+- Fallaufnahme, stabile Fall-ID, Projektrevision, benötigte Kompetenz und autorisierter Umfang.
+- Mitglieder- und Delegationsregister mit Verweisen auf genehmigte menschliche Ernennungen, Annahme, Qualifikationen und Konflikte. Identität oder Zugang allein begründen keine Entscheidungsbefugnis.
+- Unabhängige asynchrone Einzelprüfungen; Belegverweise, Feststellungen zum menschlichen Nutzen, begründete Entscheidungen, Auflagen, Korrekturmaßnahmen und Nachverfolgung.
+- Zusätzliche unabhängige Prüfung bei schwerwiegenden Risiken, wesentlichen Streitfragen oder fehlender Expertise; befangene oder unzuständige Prüfer dürfen nicht freigeben.
+- Unabhängige Rechtsbehelfsprüfung durch eine qualifizierte unbefangene Person, die nicht ursprünglich entschieden hat; andernfalls vertagen.
+- Versionierte Auditspur, Korrektur und geschützte Veröffentlichung; Vertraulichkeit, minimale Rechte und barrierefreie mehrsprachige Oberflächen.
+
+## Governance-Grenzen
+Der HCC-Gründer wählt Mitglieder ausschließlich aus bestehenden HCC-Mitgliedern nach genehmigten Regeln. Die Auswahlbefugnis erlaubt weder Eingriffe in Fälle noch einen Vorsitz. Jedes qualifizierte, delegierte und unabhängige Mitglied kann gewöhnliche Fälle im zuständigen Umfang entscheiden. Projektverantwortliche können Belege vorlegen, nicht aber ihre eigene Arbeit unabhängig genehmigen. KI unterstützt verifizierte Analyse und Übersetzung, besitzt jedoch weder Mitgliedschaft noch Genehmigungsbefugnis. Bei unzureichenden Belegen, Befugnissen, Unabhängigkeit oder Schutzmaßnahmen muss das System die Freigabe verweigern.
+
+NextCouncil misst keine Ergebnisse (NextResult), verifiziert keine Belege unabhängig (NextAudit), liefert keine Projekte aus (NextDeveloper), verwaltet keinen Quellcode (NextCode), führt keine Korrekturaufgaben aus (NextProject/NextTask) und organisiert keine allgemeine Abstimmung (NextVote). Anbieterneutrale Verträge und NextID/NextRole, NextStorage sowie NextLog sind geplante, nicht implementierte Integrationen.
+
+## Entwicklung und Veröffentlichung
+Das zunächst private Repository dient Anforderungen und Entwurf. Einen risikoarmen synthetischen Pilot erst nach gesonderter menschlicher Autorisierung und Governance-Bereitschaft umsetzen und testen. Keine echten Falldaten, Produktionsrechte oder verbindlichen Freigabesperren vor formeller Genehmigung von Rat und Kontrollen. Projektspezifischer Code, Tests und Releases bleiben hier; Planung in NextRoadmap. Englisch ist maßgebend; Lokalisierung mitentwerfen. HCC sieht standardmäßig AGPL-3.0 vor; ausdrückliche Lizenz und artefaktspezifische Ausnahmen vor Veröffentlichung prüfen.
