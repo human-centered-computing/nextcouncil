@@ -6,6 +6,10 @@
 
 ![NextCouncil · Modûla NextLife](assets/module-cover.webp)
 
+## Encûmena mirovî ya NextLife
+
+Encûmen ji mirovên ji pisporiyên cuda pêk tê û ezmûnên kesên bandorlêbûyî digire ber çavan. Endam di gotinê de wekhev in; serok an asta bilindtir a endamtiyê tune ye. Mirovên destûrdar di çarçoveya erka xwe de biryar didin. Komên xebatê dikarin lêkolîn bikin û pêşniyar bidin; bê veguhastina destûra belgekirî erêkirinê nadin. NextCouncil karê encûmenê belge dike, ne ku şûna wê bigire. Ev sêwiran e, ne çalakkirina destûran.
+
 ## Rola di NextLife de
 
 Mirovên destûrdar di çarçoveya erka xwe de rêzikên etîkê diyar dikin û li ser erêkirina projeyan biryar didin; NextApproval biryaran tomar dike.

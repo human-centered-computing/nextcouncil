@@ -6,6 +6,10 @@
 
 ![NextCouncil: Unabhängige menschliche Prüfung](assets/module-cover.webp)
 
+## Der Menschenrat von NextLife
+
+Der Rat besteht aus Menschen unterschiedlicher Fachrichtungen und berücksichtigt die Erfahrungen der Betroffenen. Alle Mitglieder haben gleiches Gehör; es gibt keinen Vorsitz und keine Rangordnung der Mitglieder. Entscheidungen treffen befugte Menschen in ihrem Zuständigkeitsbereich. Der Rat kann thematische Arbeitsgruppen für Prüfung und Empfehlungen bilden; ohne dokumentierte Delegation erteilen sie keine Freigaben. NextCouncil dokumentiert die Arbeit des Rats, ersetzt ihn aber nicht. Dies ist ein Entwurf, keine Aktivierung von Befugnissen.
+
 ## Rolle in NextLife
 
 Befugte Menschen legen ethische Regeln fest und entscheiden im Rahmen ihres Mandats über Projektfreigaben. NextApproval dokumentiert die Entscheidungen.

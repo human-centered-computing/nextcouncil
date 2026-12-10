@@ -6,6 +6,10 @@
 
 ![NextCouncil · Módulo de NextLife](assets/module-cover.webp)
 
+## Consejo humano de NextLife
+
+El Consejo reúne a personas de distintas disciplinas y toma en cuenta la experiencia de las personas afectadas. Sus integrantes tienen igual derecho a intervenir, sin presidencia ni jerarquía interna. Las personas autorizadas deciden dentro de su ámbito. El Consejo puede crear grupos de trabajo que revisen y recomienden; no aprueban sin delegación documentada. NextCouncil documenta el trabajo del Consejo, no lo sustituye. Este diseño no activa atribuciones.
+
 ## Función en NextLife
 
 Las personas autorizadas establecen las normas éticas y deciden sobre la aprobación de proyectos dentro de su mandato; NextApproval registra las decisiones.

@@ -6,6 +6,15 @@
 
 ![NextCouncil: Bağımsız insan incelemesi](assets/module-cover.webp)
 
+## NextLife’ın İnsan Konseyi
+NextLife’ın İnsan Konseyi, farklı uzmanlıkları ve çalışmadan etkilenen insanların deneyimlerini bir araya getiren bağımsız insan kuruludur. **NextCouncil**, kurulun inceleme ve kararlarını belgelediği modüldür; kurulun kendisi değildir.
+- **Eşit söz hakkı:** Başkan, sabit koltuk veya üyelik hiyerarşisi yoktur. Yazılım, tasarım, hukuk, alan uzmanlığı ve yaşanmış deneyim eşit ciddiyetle ele alınır. Her üye yetkinliği ve belgelenmiş görevi kapsamında sorumluluk alır; eşit söz hakkı herkese her konuda onay yetkisi vermez.
+- **Görev ve onay:** Kurul, insan ihtiyacını, etik kuralları, hakları ve fayda kanıtını gerektiğinde her aşamada inceler. Olağan vakada yetkili ve çıkar çatışması olmayan bir üye karar verebilir. Ciddi risk, itiraz, çıkar çatışması veya uzmanlık eksikliğinde ek bağımsız inceleme gerekir. Yetkili insan karar verir; NextApproval kararı ilgili sürümle kaydeder.
+- **Alt çalışma grupları:** Konsey konuya göre çalışma grupları oluşturabilir. İnceleme yapar, bulgu ve önerileri kaydederler; açık ve belgelenmiş yetki devri yoksa onay veremezler. Gruplar yeni bir üst–alt üyelik ilişkisi kurmaz.
+- **Yapay zekânın ve kanıtın sınırı:** NextHuman ölçütleri tanımlar; NextHumanAI dayanakları düzenler ve eksikleri işaretler. NextAudit kanıtı bağımsız doğrular. Yapay zekâ üye değildir ve karar vermez.
+
+Bu güncelleme tasarım çerçevesidir; kurul üyeliğini, yetki devrini veya bağlayıcı onay süreçlerini etkinleştirmez.
+
 ## NextLife’taki görevi
 
 Yetkili kurul üyeleri etik kuralları belirler ve yetkileri kapsamındaki projeler hakkında onay kararı verir. NextApproval bu kararları kaydeder.
