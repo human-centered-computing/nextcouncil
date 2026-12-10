@@ -16,7 +16,9 @@ NextCouncil ist die eigenständige digitale Fallverwaltung für menschenzentrier
 
 ## Rolle in NextLife
 
-![Next Council: Unabhängige menschliche Prüfung. Entscheidung und Nachverfolgung.](assets/module-relationships.de.svg)
+![Next Council: Unabhängige menschliche Prüfung. Projektfreigabe.](assets/module-relationships.de.svg)
+
+Im Rahmen seines Mandats legt der Rat ethische Regeln und Schutzmaßnahmen über [Next Ethics](https://github.com/human-centered-computing/nextethics/blob/main/README.de.md) fest und trifft Projektfreigabeentscheidungen über [Next Approval](https://github.com/human-centered-computing/nextapproval/blob/main/README.de.md). Die zuständigen Ratsmitglieder entscheiden; die Software dokumentiert die Entscheidung zur geprüften Projektrevision.
 
 ## Technischer Entwurf (Vorschlag)
 - [Anforderungen und Prüfablauf](docs/REQUIREMENTS.md)
