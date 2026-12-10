@@ -2,11 +2,31 @@
 
 **NextLife modülü.**
 
+**Dil seçimi:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 ![NextCouncil: Bağımsız insan incelemesi](assets/module-cover.webp)
+
+## NextLife’taki görevi
+
+Yetkili kurul üyeleri etik kuralları belirler ve yetkileri kapsamındaki projeler hakkında onay kararı verir. NextApproval bu kararları kaydeder.
+
+### Kapsam ve güvenceler
+
+Kanıtı, kararın gerekçesini ve izlenecek adımları kaydeder. Yazılım kurul üyesi atamaz veya yetki veremez.
+
+## İlgili modüller
+
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.tr.md) · Yetkili insanların belirlediği etik kuralları ve koruyucu önlemleri belgeler.
+- [NextApproval](https://github.com/human-centered-computing/nextapproval/blob/main/README.tr.md) · Yetkili insanın kararını incelenen proje sürümüyle ilişkilendirerek kaydeder.
+- [NextAudit](https://github.com/human-centered-computing/nextaudit/blob/main/README.tr.md) · Kanıtı ve ilgili sürümü bağımsız olarak doğrular; onay kararı vermez.
+- [NextHuman](https://github.com/human-centered-computing/nexthuman/blob/main/README.tr.md) · İnsan ve yapay zekânın birlikte çalışma ve değerlendirme ölçütlerini belirler.
+- [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.tr.md) · NextAI üzerine kurulan uzman destek modülüdür. Kanıtları düzenler, eksikleri ve çelişkileri işaretler; karar vermez.
+
+## Mevcut dokümantasyon
 
 > Çeviri durumu: Yapay zekâ destekli taslak; insan dil incelemesi bekliyor.
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 
 **Durum:** Kuruluş aşamasındaki yazılım çalışma alanı; yalnız dokümantasyon. Çalışan uygulama, aktif kurul, atama, vaka kararı veya yayın kapısı yoktur.
 

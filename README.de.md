@@ -2,11 +2,31 @@
 
 **NextLife-Modul.**
 
+**Sprache wählen:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 ![NextCouncil: Unabhängige menschliche Prüfung](assets/module-cover.webp)
+
+## Rolle in NextLife
+
+Befugte Menschen legen ethische Regeln fest und entscheiden im Rahmen ihres Mandats über Projektfreigaben. NextApproval dokumentiert die Entscheidungen.
+
+### Umfang und Schutzmaßnahmen
+
+Dokumentiert Nachweise, die Begründung der Entscheidung und die Folgemaßnahmen. Das Werkzeug ernennt keine Ratsmitglieder und erteilt keine Befugnisse.
+
+## Zugehörige Module
+
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.de.md) · Dokumentiert die von befugten Personen festgelegten ethischen Regeln und Schutzmaßnahmen.
+- [NextApproval](https://github.com/human-centered-computing/nextapproval/blob/main/README.de.md) · Dokumentiert die Entscheidung der befugten Person zur geprüften Projektfassung.
+- [NextAudit](https://github.com/human-centered-computing/nextaudit/blob/main/README.de.md) · Prüft Nachweise und die jeweils konkrete Fassung unabhängig. Es trifft keine Freigabeentscheidungen.
+- [NextHuman](https://github.com/human-centered-computing/nexthuman/blob/main/README.de.md) · Legt die Kriterien für die Zusammenarbeit zwischen Mensch und KI und für deren Bewertung fest.
+- [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.de.md) · Spezialisierte Unterstützung auf Basis von NextAI. Sie ordnet Nachweise, weist auf Lücken oder Widersprüche hin und trifft keine Entscheidungen.
+
+## Vorhandene Dokumentation
 
 > Übersetzungsstatus: KI-unterstützter Entwurf, menschliche Sprachprüfung ausstehend.
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 
 **Status:** Arbeitsbereich im Aufbau – nur Dokumentation. Keine laufende Anwendung, kein aktiver Rat, keine Ernennungen, Fallentscheidungen oder Freigabesperren.
 

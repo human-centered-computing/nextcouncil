@@ -2,9 +2,27 @@
 
 **NextLife module.**
 
+**Read in:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 ![NextCouncil: Independent human review](assets/module-cover.webp)
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+## Role in NextLife
+
+Authorized people set ethical rules and decide project approvals within their mandate. NextApproval records their decisions.
+
+### Scope and safeguards
+
+Records evidence, the reason for the decision and follow-up. The tool does not appoint Council members or confer authority.
+
+## Related modules
+
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) · Documents ethical rules and safeguards set by authorized people.
+- [NextApproval](https://github.com/human-centered-computing/nextapproval/blob/main/README.md) · Records an authorized human decision for the reviewed project revision.
+- [NextAudit](https://github.com/human-centered-computing/nextaudit/blob/main/README.md) · Independently checks evidence and exact revisions; it does not decide approvals.
+- [NextHuman](https://github.com/human-centered-computing/nexthuman/blob/main/README.md) · Defines human–AI collaboration and its evaluation criteria.
+- [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.md) · Specialized support built on NextAI; it organizes evidence and flags gaps or contradictions. It does not decide.
+
+## Existing documentation
 
 **Status:** Founding software workspace — documentation only. No running application, active Council, appointments, case decisions, or release gate.
 

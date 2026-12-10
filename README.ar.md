@@ -1,8 +1,36 @@
 # NextCouncil
 
+**وحدة NextLife.**
+
+**اختر اللغة:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+![NextCouncil · وحدة NextLife](assets/module-cover.webp)
+
+## الدور في NextLife
+
+يضع أشخاص مخوّلون القواعد الأخلاقية ويبتّون في الموافقة على المشاريع ضمن نطاق صلاحياتهم، ويسجل NextApproval قراراتهم.
+
+### النطاق وتدابير الحماية
+
+يوثّق الأدلة وأسباب القرار والمتابعة. لا تعيّن الأداة أعضاء المجلس ولا تمنح الصلاحيات.
+
+![NextCouncil · مخطط علاقات الوحدة](assets/module-relationships.shared.svg)
+
+*يعرض المخطط علاقات التصميم، ولا يثبت وجود تكامل تشغيلي.*
+
+## الوحدات ذات الصلة
+
+- [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.ar.md) · يوثّق القواعد الأخلاقية وتدابير الحماية التي يحددها أشخاص مخوّلون.
+- [NextApproval](https://github.com/human-centered-computing/nextapproval/blob/main/README.ar.md) · يسجل قرار الشخص المخوّل بشأن نسخة المشروع التي خضعت للمراجعة.
+- [NextAudit](https://github.com/human-centered-computing/nextaudit/blob/main/README.ar.md) · يدقّق بصورة مستقلة في الأدلة والإصدارات المعنية، ولا يتخذ قرارات الموافقة.
+- [NextHuman](https://github.com/human-centered-computing/nexthuman/blob/main/README.ar.md) · يحدد معايير التعاون بين الإنسان والذكاء الاصطناعي ومعايير تقييمه.
+- [NextHumanAI](https://github.com/human-centered-computing/nextroadmap/blob/main/NextHumanAI/README.ar.md) · دعم متخصص مبني على NextAI ينظم الأدلة وينبّه إلى الثغرات أو التناقضات. لا يتخذ القرارات.
+
+## الوثائق الحالية
+
 > حالة الترجمة: مسودة بمساعدة الذكاء الاصطناعي، بانتظار مراجعة لغوية بشرية.
 
-[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
+
 
 **الحالة:** مساحة عمل تأسيسية للبرمجيات، للتوثيق فقط. لا يوجد تطبيق عامل أو مجلس نشط أو تعيينات أو قرارات حالات أو بوابة إصدار نافذة.
 
