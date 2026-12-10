@@ -1,6 +1,8 @@
 # NextCouncil
 
-![Next Council: Independent human review](assets/module-cover.webp)
+**NextLife module.**
+
+![NextCouncil: Independent human review](assets/module-cover.webp)
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
@@ -14,9 +16,9 @@ NextCouncil is the independent digital case-management application for human-cen
 
 ## Place in NextLife
 
-![Next Council: Independent human review. Project approval decision.](assets/module-relationships.en.svg)
+![NextCouncil: Independent human review. Project approval decision.](assets/module-relationships.en.svg)
 
-Within its delegated authority, the HCRC determines ethical rules and safeguards through [Next Ethics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) and makes project approval decisions using [Next Approval](https://github.com/human-centered-computing/nextapproval/blob/main/README.md). The council members decide; the software records the decision against the reviewed project revision.
+Within its delegated authority, the HCRC determines ethical rules and safeguards through [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.md) and makes project approval decisions using [NextApproval](https://github.com/human-centered-computing/nextapproval/blob/main/README.md). The council members decide; the software records the decision against the reviewed project revision.
 
 ## Technical design (proposed)
 

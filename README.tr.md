@@ -1,6 +1,8 @@
 # NextCouncil
 
-![Next Council: Bağımsız insan incelemesi](assets/module-cover.webp)
+**NextLife modülü.**
+
+![NextCouncil: Bağımsız insan incelemesi](assets/module-cover.webp)
 
 > Çeviri durumu: Yapay zekâ destekli taslak; insan dil incelemesi bekliyor.
 
@@ -16,9 +18,9 @@ NextCouncil, HCC ekosisteminde insan merkezli yönetişim ve inceleme için bağ
 
 ## NextLife içindeki konumu
 
-![Next Council: Bağımsız insan incelemesi. Proje onay kararı.](assets/module-relationships.tr.svg)
+![NextCouncil: Bağımsız insan incelemesi. Proje onay kararı.](assets/module-relationships.tr.svg)
 
-Kurul, kendisine verilen yetki kapsamında etik kuralları ve koruyucu önlemleri [Next Ethics](https://github.com/human-centered-computing/nextethics/blob/main/README.tr.md) üzerinden belirler. Proje onay kararlarını [Next Approval](https://github.com/human-centered-computing/nextapproval/blob/main/README.tr.md) üzerinden yürütür. Kararı yetkili kurul üyeleri verir; yazılım kararı incelenen proje sürümüyle ilişkilendirerek kaydeder.
+Kurul, kendisine verilen yetki kapsamında etik kuralları ve koruyucu önlemleri [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.tr.md) üzerinden belirler. Proje onay kararlarını [NextApproval](https://github.com/human-centered-computing/nextapproval/blob/main/README.tr.md) üzerinden yürütür. Kararı yetkili kurul üyeleri verir; yazılım kararı incelenen proje sürümüyle ilişkilendirerek kaydeder.
 
 ## Teknik tasarım (öneri)
 - [Gereksinimler ve inceleme iş akışı](docs/REQUIREMENTS.md)

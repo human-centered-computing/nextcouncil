@@ -1,6 +1,8 @@
 # NextCouncil
 
-![Next Council: Unabhängige menschliche Prüfung](assets/module-cover.webp)
+**NextLife-Modul.**
+
+![NextCouncil: Unabhängige menschliche Prüfung](assets/module-cover.webp)
 
 > Übersetzungsstatus: KI-unterstützter Entwurf, menschliche Sprachprüfung ausstehend.
 
@@ -16,9 +18,9 @@ NextCouncil ist die eigenständige digitale Fallverwaltung für menschenzentrier
 
 ## Rolle in NextLife
 
-![Next Council: Unabhängige menschliche Prüfung. Projektfreigabe.](assets/module-relationships.de.svg)
+![NextCouncil: Unabhängige menschliche Prüfung. Projektfreigabe.](assets/module-relationships.de.svg)
 
-Im Rahmen seines Mandats legt der Rat ethische Regeln und Schutzmaßnahmen über [Next Ethics](https://github.com/human-centered-computing/nextethics/blob/main/README.de.md) fest und trifft Projektfreigabeentscheidungen über [Next Approval](https://github.com/human-centered-computing/nextapproval/blob/main/README.de.md). Die zuständigen Ratsmitglieder entscheiden; die Software dokumentiert die Entscheidung zur geprüften Projektrevision.
+Im Rahmen seines Mandats legt der Rat ethische Regeln und Schutzmaßnahmen über [NextEthics](https://github.com/human-centered-computing/nextethics/blob/main/README.de.md) fest und trifft Projektfreigabeentscheidungen über [NextApproval](https://github.com/human-centered-computing/nextapproval/blob/main/README.de.md). Die zuständigen Ratsmitglieder entscheiden; die Software dokumentiert die Entscheidung zur geprüften Projektrevision.
 
 ## Technischer Entwurf (Vorschlag)
 - [Anforderungen und Prüfablauf](docs/REQUIREMENTS.md)
