@@ -1,5 +1,7 @@
 # NextCouncil
 
+![Next Council: Unabhängige menschliche Prüfung](assets/module-cover.webp)
+
 > Übersetzungsstatus: KI-unterstützter Entwurf, menschliche Sprachprüfung ausstehend.
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
@@ -11,6 +13,10 @@ NextCouncil ist die eigenständige digitale Fallverwaltung für menschenzentrier
 - Der [Human-Centered Review Council](https://github.com/human-centered-computing/human-centered-review-council) legt institutionelle Regeln und menschliche Entscheidungsbefugnisse fest; er ist nicht die Software.
 - [NextRoadmap: NextCouncil](https://github.com/human-centered-computing/nextroadmap/tree/main/NextCouncil) verfolgt Vorschlag und Umsetzungsvoraussetzungen.
 - Die [HCC-Richtlinien](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md) gelten für alle Arbeiten.
+
+## Rolle in NextLife
+
+![Next Council: Unabhängige menschliche Prüfung. Entscheidung und Nachverfolgung.](assets/module-relationships.de.svg)
 
 ## Technischer Entwurf (Vorschlag)
 - [Anforderungen und Prüfablauf](docs/REQUIREMENTS.md)

@@ -1,5 +1,7 @@
 # NextCouncil
 
+![Next Council: Bağımsız insan incelemesi](assets/module-cover.webp)
+
 > Çeviri durumu: Yapay zekâ destekli taslak; insan dil incelemesi bekliyor.
 
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
@@ -11,6 +13,10 @@ NextCouncil, HCC ekosisteminde insan merkezli yönetişim ve inceleme için bağ
 - [Human-Centered Review Council](https://github.com/human-centered-computing/human-centered-review-council) kurumsal kuralları ve insan yetkisini belirler; yazılım değildir.
 - [NextRoadmap: NextCouncil](https://github.com/human-centered-computing/nextroadmap/tree/main/NextCouncil) öneriyi ve uygulama önkoşullarını izler.
 - [HCC politikaları](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md) geçerlidir.
+
+## NextLife içindeki konumu
+
+![Next Council: Bağımsız insan incelemesi. Karar ve takip.](assets/module-relationships.tr.svg)
 
 ## Teknik tasarım (öneri)
 - [Gereksinimler ve inceleme iş akışı](docs/REQUIREMENTS.md)

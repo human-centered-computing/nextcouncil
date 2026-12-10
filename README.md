@@ -1,5 +1,7 @@
 # NextCouncil
 
+![Next Council: Independent human review](assets/module-cover.webp)
+
 [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md)
 
 **Status:** Founding software workspace — documentation only. No running application, active Council, appointments, case decisions, or release gate.
@@ -9,6 +11,10 @@ NextCouncil is the independent digital case-management application for human-cen
 - [Human-Centered Review Council (HCRC)](https://github.com/human-centered-computing/human-centered-review-council) defines the institutional rules and human authority. It is not the software.
 - [NextRoadmap: NextCouncil](https://github.com/human-centered-computing/nextroadmap/tree/main/NextCouncil) tracks the proposal and implementation prerequisites.
 - [HCC policies](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md) apply to all work.
+
+## Place in NextLife
+
+![Next Council: Independent human review. Decision and follow-up.](assets/module-relationships.en.svg)
 
 ## Technical design (proposed)
 
