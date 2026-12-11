@@ -9,3 +9,7 @@ The Council assigns independent human reviewers by scope and competence. Review 
 [Reviewer ethics](https://github.com/human-centered-computing/nextethics/blob/main/NextArticle/Reviewers/README.md)
 
 Applicable ethics rules: [NA-R01](https://github.com/human-centered-computing/nextethics/blob/main/NextArticle/Reviewers/README.md#na-r01) · [NA-R02](https://github.com/human-centered-computing/nextethics/blob/main/NextArticle/Reviewers/README.md#na-r02) · [NA-R03](https://github.com/human-centered-computing/nextethics/blob/main/NextArticle/Reviewers/README.md#na-r03).
+
+## Reviewer register
+
+- [Murat Delen (`muratdelen`)](https://github.com/muratdelen) — General human reviewer. No assignment or approval authority is conferred by this entry; does not independently review manuscripts authored or managed by him.
