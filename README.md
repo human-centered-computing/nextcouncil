@@ -19,6 +19,8 @@ This is a design update. It does not activate membership, delegated authority or
 
 The Council may create a dedicated human working group for scholarly work. Authors, independent domain/methods reviewers and ethics reviewers are assigned separately; no one independently reviews their own work. NextEthics provides the rules, and authorized people perform review and decide. NextCouncil records assignments and governance decisions, NextApproval records authorized human approvals, and [NextArticle](https://github.com/human-centered-computing/nextarticle/blob/main/PEER-REVIEW.md) holds the manuscript and peer-review workspace. The group does not change equal voice or the requirement for an explicit documented mandate; this document appoints or authorizes no one.
 
+[NextArticle working group](NextArticle/README.md)
+
 ## Role in NextLife
 
 Authorized people set ethical rules and decide project approvals within their mandate. NextApproval records their decisions.
