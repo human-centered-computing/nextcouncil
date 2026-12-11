@@ -15,6 +15,15 @@ NextLife’ın İnsan Konseyi, farklı uzmanlıkları ve çalışmadan etkilenen
 
 Bu güncelleme tasarım çerçevesidir; kurul üyeliğini, yetki devrini veya bağlayıcı onay süreçlerini etkinleştirmez.
 
+## NextLife yönetişim kuralı: İnsan rolleri ve grupları
+
+**NextLife adına görev üstlenen her insan rolü ile NextLife içindeki tüm insan konseyleri ve çalışma grupları, NextLife İnsan Konseyi çatısı altında tanımlanır ve NextCouncil’da belgelenir.** Yazılım yetki vermez. Her rol için sorumluluk, yetkinlik, erişim sınırı, yetki devri ve çıkar çatışması güvenceleri yazılır. Üyelik, unvan veya eşit söz hakkı herkese onay yetkisi vermez. Kullanıcılar, araştırma katılımcıları ve etkilenen kişiler sırf katıldıkları için konsey üyesi olmaz.
+
+İngilizce klasör adları ve İngilizce ana `README.md` kullanılır; Türkçe ve Almanca çeviriler aynı yerde tutulur. İlgili rol yolları NextEthics’te eşlenir: görev ve yetki NextCouncil’da, sürümlü etik kurallar NextEthics’te tutulur. Bağlantılar karşılıklıdır ve aynı dili açar. Uygulamalar kendi iş akışlarını ve kayıtlarını tutmaya devam eder.
+
+- **Mevcut örnek:** [NextArticle yazarları ve hakemleri](NextArticle/README.tr.md) ↔ [NextEthics’te karşılık gelen kurallar](https://github.com/human-centered-computing/nextethics/blob/main/NextArticle/README.tr.md).
+- **Gelecek örneği:** İnsan geliştiricilerin görevleri burada bir `Developers` grubunda tanımlanabilir; geliştirme işleri NextDeveloper’da yürür. Bu örnek bir grubu kurmaz veya kimseyi görevlendirmez.
+
 ## NextArticle Araştırma ve Hakemlik Çalışma Grubu
 
 Konsey altında akademik çalışmalar için özel insan çalışma grubu oluşturulabilir. Yazarlar, bağımsız alan/yöntem hakemleri ve etik inceleyiciler ayrı görevlendirilir; hiç kimse kendi çalışmasının bağımsız hakemi olmaz. NextEthics kuralları sağlar; yetkili insanlar incelemeyi ve kararı yürütür. NextCouncil görevlendirme ve karar kaydını, NextApproval yetkili insanın onay kaydını, [NextArticle](https://github.com/human-centered-computing/nextarticle/blob/main/PEER-REVIEW.tr.md) makale ve hakemlik iş alanını tutar. Bu grup mevcut eşit söz hakkını ve açık yazılı yetki devri kuralını değiştirmez; bu belge atama veya yetki vermez.
