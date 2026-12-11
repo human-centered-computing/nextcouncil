@@ -1,8 +1,8 @@
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 # NextCouncil
 
 **NextLife-Modul.**
-
-**Sprache wählen:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 ![NextCouncil: Unabhängige menschliche Prüfung](assets/module-cover.webp)
 
@@ -38,8 +38,6 @@ Dokumentiert Nachweise, die Begründung der Entscheidung und die Folgemaßnahmen
 ## Vorhandene Dokumentation
 
 > Übersetzungsstatus: KI-unterstützter Entwurf, menschliche Sprachprüfung ausstehend.
-
-
 
 **Status:** Arbeitsbereich im Aufbau – nur Dokumentation. Keine laufende Anwendung, kein aktiver Rat, keine Ernennungen, Fallentscheidungen oder Freigabesperren.
 
