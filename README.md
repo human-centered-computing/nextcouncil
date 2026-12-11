@@ -15,6 +15,15 @@ The NextLife Human Council is an independent human body that brings together div
 
 This is a design update. It does not activate membership, delegated authority or binding approval processes.
 
+## NextLife governance rule: human roles and groups
+
+**Every human role performing work on behalf of NextLife, and every human council or working group within NextLife, is defined under the NextLife Human Council and documented in NextCouncil.** The software does not create authority. Record the role’s responsibilities, competence, access limits, delegation and conflict safeguards. Membership, job titles and equal voice do not grant blanket approval authority. Users, research participants and affected people do not become Council members merely by participating.
+
+Use English directory names and canonical English `README.md` files, with Turkish and German translations where the structure is documented. Mirror the relevant role paths in NextEthics: NextCouncil owns role descriptions and mandates; NextEthics owns versioned ethical rules, with reciprocal links in the same language. Applications retain their own workflows and records.
+
+- **Current example:** [NextArticle Authors and Reviewers](NextArticle/README.md) ↔ [matching NextEthics rules](https://github.com/human-centered-computing/nextethics/blob/main/NextArticle/README.md).
+- **Future example:** a `Developers` group can record scoped human developer responsibilities here; development work stays in NextDeveloper. No group or appointment is activated by this example.
+
 ## NextArticle Research and Peer Review Working Group
 
 The Council may create a dedicated human working group for scholarly work. Authors, independent domain/methods reviewers and ethics reviewers are assigned separately; no one independently reviews their own work. NextEthics provides the rules, and authorized people perform review and decide. NextCouncil records assignments and governance decisions, NextApproval records authorized human approvals, and [NextArticle](https://github.com/human-centered-computing/nextarticle/blob/main/PEER-REVIEW.md) holds the manuscript and peer-review workspace. The group does not change equal voice or the requirement for an explicit documented mandate; this document appoints or authorizes no one.
