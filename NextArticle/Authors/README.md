@@ -9,3 +9,7 @@ Authors own the research question, method, evidence, interpretation, manuscript 
 [Author ethics](https://github.com/human-centered-computing/nextethics/blob/main/NextArticle/Authors/README.md)
 
 Applicable ethics rules: [NA-A01](https://github.com/human-centered-computing/nextethics/blob/main/NextArticle/Authors/README.md#na-a01) · [NA-A02](https://github.com/human-centered-computing/nextethics/blob/main/NextArticle/Authors/README.md#na-a02) · [NA-A03](https://github.com/human-centered-computing/nextethics/blob/main/NextArticle/Authors/README.md#na-a03).
+
+## Recorded author assignments
+
+- [Murat Delen (`muratdelen`)](https://github.com/muratdelen) — responsible author and handoff decision contact for [NH-001](https://github.com/human-centered-computing/nextagora/blob/main/NextHome/Human-Centered-Transformation-Architecture-in-the-Age-of-AI--A-Three-Center-Deliberation-Model-for-Human-AI-Collaboration/README.md). This does not confer independent reviewer authority.
