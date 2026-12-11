@@ -10,6 +10,15 @@
 
 Der Rat besteht aus Menschen unterschiedlicher Fachrichtungen und berücksichtigt die Erfahrungen der Betroffenen. Alle Mitglieder haben gleiches Gehör; es gibt keinen Vorsitz und keine Rangordnung der Mitglieder. Entscheidungen treffen befugte Menschen in ihrem Zuständigkeitsbereich. Der Rat kann thematische Arbeitsgruppen für Prüfung und Empfehlungen bilden; ohne dokumentierte Delegation erteilen sie keine Freigaben. NextCouncil dokumentiert die Arbeit des Rats, ersetzt ihn aber nicht. Dies ist ein Entwurf, keine Aktivierung von Befugnissen.
 
+## NextLife-Governance-Regel: menschliche Rollen und Gruppen
+
+**Alle Rollen, in denen Menschen im Auftrag von NextLife arbeiten, sowie alle menschlichen Räte und Arbeitsgruppen von NextLife werden unter dem Menschenrat von NextLife definiert und in NextCouncil dokumentiert.** Die Software erteilt keine Befugnisse. Aufgaben, Fachkompetenz, Zugriffsgrenzen, Delegation und Regeln für Interessenkonflikte werden festgehalten. Mitgliedschaft und gleiches Gehör verleihen keine pauschale Freigabebefugnis. Nutzende, Teilnehmende und Betroffene werden durch ihre Teilnahme nicht zu Ratsmitgliedern.
+
+Ordnernamen und die maßgeblichen `README.md`-Dateien sind auf Englisch; türkische und deutsche Fassungen liegen im selben Ordner. NextEthics spiegelt die relevanten Rollenpfade. NextCouncil hält Aufgaben und Mandate fest, NextEthics die versionierten Ethikregeln. Die Links führen wechselseitig zur jeweiligen Sprachfassung. Anwendungen behalten ihre eigenen Abläufe und Aufzeichnungen.
+
+- **Bestehendes Beispiel:** [Autorenschaft und Begutachtung für NextArticle](NextArticle/README.de.md) ↔ [zugehörige NextEthics-Regeln](https://github.com/human-centered-computing/nextethics/blob/main/NextArticle/README.de.md).
+- **Künftiges Beispiel:** Eine Gruppe `Developers` kann hier menschliche Entwicklungsaufgaben beschreiben; die Arbeit selbst bleibt in NextDeveloper. Das Beispiel setzt keine Gruppe ein und ernennt niemanden.
+
 ## Rolle in NextLife
 
 Befugte Menschen legen ethische Regeln fest und entscheiden im Rahmen ihres Mandats über Projektfreigaben. NextApproval dokumentiert die Entscheidungen.
