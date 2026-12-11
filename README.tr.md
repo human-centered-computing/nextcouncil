@@ -19,6 +19,8 @@ Bu güncelleme tasarım çerçevesidir; kurul üyeliğini, yetki devrini veya ba
 
 Konsey altında akademik çalışmalar için özel insan çalışma grubu oluşturulabilir. Yazarlar, bağımsız alan/yöntem hakemleri ve etik inceleyiciler ayrı görevlendirilir; hiç kimse kendi çalışmasının bağımsız hakemi olmaz. NextEthics kuralları sağlar; yetkili insanlar incelemeyi ve kararı yürütür. NextCouncil görevlendirme ve karar kaydını, NextApproval yetkili insanın onay kaydını, [NextArticle](https://github.com/human-centered-computing/nextarticle/blob/main/PEER-REVIEW.tr.md) makale ve hakemlik iş alanını tutar. Bu grup mevcut eşit söz hakkını ve açık yazılı yetki devri kuralını değiştirmez; bu belge atama veya yetki vermez.
 
+[NextArticle çalışma grubu](NextArticle/README.tr.md)
+
 ## NextLife’taki görevi
 
 Yetkili kurul üyeleri etik kuralları belirler ve yetkileri kapsamındaki projeler hakkında onay kararı verir. NextApproval bu kararları kaydeder.
