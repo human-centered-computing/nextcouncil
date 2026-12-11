@@ -65,3 +65,5 @@ NextCouncil misst keine Ergebnisse (NextResult), verifiziert keine Belege unabh�
 
 ## Entwicklung und Veröffentlichung
 Das zunächst private Repository dient Anforderungen und Entwurf. Einen risikoarmen synthetischen Pilot erst nach gesonderter menschlicher Autorisierung und Governance-Bereitschaft umsetzen und testen. Keine echten Falldaten, Produktionsrechte oder verbindlichen Freigabesperren vor formeller Genehmigung von Rat und Kontrollen. Projektspezifischer Code, Tests und Releases bleiben hier; Planung in NextRoadmap. Englisch ist maßgebend; Lokalisierung mitentwerfen. HCC sieht standardmäßig AGPL-3.0 vor; ausdrückliche Lizenz und artefaktspezifische Ausnahmen vor Veröffentlichung prüfen.
+
+- [NextArticle-Arbeitsgruppe](NextArticle/README.de.md)
