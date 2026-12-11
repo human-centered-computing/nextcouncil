@@ -1,8 +1,8 @@
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 # NextCouncil
 
 **وحدة NextLife.**
-
-**اختر اللغة:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 ![NextCouncil · وحدة NextLife](assets/module-cover.webp)
 
@@ -33,8 +33,6 @@
 ## الوثائق الحالية
 
 > حالة الترجمة: مسودة بمساعدة الذكاء الاصطناعي، بانتظار مراجعة لغوية بشرية.
-
-
 
 **الحالة:** مساحة عمل تأسيسية للبرمجيات، للتوثيق فقط. لا يوجد تطبيق عامل أو مجلس نشط أو تعيينات أو قرارات حالات أو بوابة إصدار نافذة.
 

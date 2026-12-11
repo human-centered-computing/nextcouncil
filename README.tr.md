@@ -1,8 +1,8 @@
+[English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 # NextCouncil
 
 **NextLife modülü.**
-
-**Dil seçimi:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
 ![NextCouncil: Bağımsız insan incelemesi](assets/module-cover.webp)
 
@@ -49,8 +49,6 @@ Kanıtı, kararın gerekçesini ve izlenecek adımları kaydeder. Yazılım kuru
 ## Mevcut dokümantasyon
 
 > Çeviri durumu: Yapay zekâ destekli taslak; insan dil incelemesi bekliyor.
-
-
 
 **Durum:** Kuruluş aşamasındaki yazılım çalışma alanı; yalnız dokümantasyon. Çalışan uygulama, aktif kurul, atama, vaka kararı veya yayın kapısı yoktur.
 
