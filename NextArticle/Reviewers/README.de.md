@@ -9,3 +9,7 @@ Der Rat weist unabhängige menschliche Gutachtende nach Fachkompetenz und Zustä
 [Ethik für Gutachterinnen und Gutachter](https://github.com/human-centered-computing/nextethics/blob/main/NextArticle/Reviewers/README.de.md)
 
 Zugehörige Ethikregeln: [NA-R01](https://github.com/human-centered-computing/nextethics/blob/main/NextArticle/Reviewers/README.de.md#na-r01) · [NA-R02](https://github.com/human-centered-computing/nextethics/blob/main/NextArticle/Reviewers/README.de.md#na-r02) · [NA-R03](https://github.com/human-centered-computing/nextethics/blob/main/NextArticle/Reviewers/README.de.md#na-r03).
+
+## Verzeichnis der Gutachtenden
+
+- [Murat Delen (`muratdelen`)](https://github.com/muratdelen) — Allgemeine menschliche Gutachterrolle. Der Eintrag erteilt kein Mandat und keine Freigabebefugnis; keine unabhängige Begutachtung eigener oder verantworteter Arbeiten.
