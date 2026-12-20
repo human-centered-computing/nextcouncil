@@ -16,4 +16,8 @@ GitHub does not allow authors to approve their own PR. Use a proposal PR authore
 
 In `Decisions/`, maintain one record per decision, including the frozen proposal link, voting threshold, account IDs as appropriate to the audience, vote links and result. Use [the evidence template](GITHUB-VOTE-EVIDENCE.md). Close the record only after the actual evidence is verified. Do not publish email addresses, keys, private membership evidence or private deliberation. Restrict non-public evidence to the authorized audience. Do not backfill a GitHub vote where only an earlier chat approval exists.
 
+### Verification workflow
+
+The read-only [vote verifier and policy setup](VotePolicies/README.md) checks GitHub reviews for a decision already registered on main. It does not sign, change permissions, or publish.
+
 References: [Reviewing a PR](https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request) · [Review API](https://docs.github.com/en/rest/pulls/reviews) · [Commit signature verification](https://docs.github.com/en/authentication/managing-commit-signature-verification/about-commit-signature-verification).

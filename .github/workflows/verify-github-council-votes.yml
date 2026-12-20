@@ -1,0 +1,28 @@
+name: Verify GitHub Council votes
+on:
+  workflow_dispatch:
+    inputs:
+      decision_id:
+        description: "Decision ID already registered on main"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main' && github.repository == 'human-centered-computing/nextcouncil'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Read and verify the reviews against the frozen revision
+        env:
+          DECISION_ID: ${{ inputs.decision_id }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 council_signing/verify_github_votes.py "$DECISION_ID"

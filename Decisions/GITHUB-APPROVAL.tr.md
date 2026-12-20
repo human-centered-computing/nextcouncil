@@ -16,4 +16,8 @@ GitHub, PR sahibinin kendi PR’ını onaylamasına izin vermez. Öneriyi oy kul
 
 `Decisions/` altında her karar için tek kayıt tutulur. Dondurulmuş metin bağlantısı, karar eşiği, paylaşımı uygun hesap bilgileri, oy kanıtı bağlantıları ve sonuç yazılır. [Kanıt şablonunu](GITHUB-VOTE-EVIDENCE.md) kullan. Gerçek kanıt doğrulanmadan kaydı kapatma. E-posta, anahtar, özel yetki belgeleri ve kurul içi yazışmaları yayımlama; gereken özel kanıtı sadece yetkili kişilere aç. Önceki bir sohbet onayını geriye dönük GitHub oyu gibi gösterme.
 
+### Doğrulama iş akışı
+
+Salt okunur [oy doğrulayıcısı ve politika kurulumu](VotePolicies/README.md), ana dalda önceden kayda alınan kararın GitHub oylarını kontrol eder. İmza atmaz, yetkileri değiştirmez, yayın yapmaz.
+
 Kaynaklar: [PR inceleme](https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request) · [İnceleme API’si](https://docs.github.com/en/rest/pulls/reviews) · [Commit imza doğrulaması](https://docs.github.com/en/authentication/managing-commit-signature-verification/about-commit-signature-verification).
