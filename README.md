@@ -6,6 +6,8 @@
 
 ![NextCouncil: Independent human review](assets/module-cover.webp)
 
+[Proposed GitHub-account voting workflow](Decisions/GITHUB-APPROVAL.md)
+
 ## NextLife Human Council
 The NextLife Human Council is an independent human body that brings together diverse expertise and the experience of affected people. **NextCouncil** is the module that documents its reviews and decisions; it is not the Council itself.
 - **Equal voice:** There is no chair, fixed set of seats or hierarchy of members. Software, design, legal, domain and lived expertise receive equal consideration. Members take responsibility within their competence and documented remit; equal voice is not universal approval authority.

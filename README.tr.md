@@ -6,6 +6,8 @@
 
 ![NextCouncil: Bağımsız insan incelemesi](assets/module-cover.webp)
 
+[GitHub hesabıyla oy verme önerisi](Decisions/GITHUB-APPROVAL.tr.md)
+
 ## NextLife’ın İnsan Konseyi
 NextLife’ın İnsan Konseyi, farklı uzmanlıkları ve çalışmadan etkilenen insanların deneyimlerini bir araya getiren bağımsız insan kuruludur. **NextCouncil**, kurulun inceleme ve kararlarını belgelediği modüldür; kurulun kendisi değildir.
 - **Eşit söz hakkı:** Başkan, sabit koltuk veya üyelik hiyerarşisi yoktur. Yazılım, tasarım, hukuk, alan uzmanlığı ve yaşanmış deneyim eşit ciddiyetle ele alınır. Her üye yetkinliği ve belgelenmiş görevi kapsamında sorumluluk alır; eşit söz hakkı herkese her konuda onay yetkisi vermez.
