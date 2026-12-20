@@ -1,0 +1,9 @@
+# NextEthics 1.0 publication decision / NextEthics 1.0 yayın kararı
+
+- **Decision ID / Karar no:** NEXTETHICS-1.0-2026-12-20
+- **Council / Kurul:** Human-Centered Legal Council (İnsan Merkezli Hukuk Konseyi), under the Human-Centered Council (İnsan Merkezli Konsey).
+- **Scope / Kapsam:** First numbered release of the Human-Centered Collaboration Agreement for Humanity, version 1.0, at exact NextEthics source revision `e1076561a61d73f7a2523062850557b331355272`. No authorization for unrelated changes or actions.
+- **Approved text / Onaylanan metin:** [English source](https://github.com/human-centered-computing/nextethics/blob/e1076561a61d73f7a2523062850557b331355272/HUMAN-AI-COLLABORATION-AGREEMENT.md) · [Türkçe metin](https://github.com/human-centered-computing/nextethics/blob/e1076561a61d73f7a2523062850557b331355272/HUMAN-AI-COLLABORATION-AGREEMENT.tr.md) · [NextEthics #65](https://github.com/human-centered-computing/nextethics/pull/65).
+- **Human decision / İnsan kararı:** Murat Delen explicitly approved publication on behalf of the Legal Council on 20 December 2026 and stated that he was the only member authorized to vote for this decision. Reported result: one affirmative vote out of one eligible vote; no objections or abstentions reported.
+- **Reason / Gerekçe:** Adopt one common human-centered working agreement for humans and AI. The first release documents informed human approval, mutual explicit acceptance of the same agreement before the HumanAI session and seal, and a reasoned, unanimous process for future versions.
+- **Record scope / Kayıt sınırı:** This records the approving individual's explicit decision and stated capacity. It is not a separate appointment, independently audited membership record, electronic signature, or legal contract. Publication is separate from this record; any substantive change requires a new decision.
